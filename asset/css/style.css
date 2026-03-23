@@ -195,24 +195,3 @@
     bottom: -35px;
     left: 0;
 }
-
-/* 스와이퍼 색수정 */
-.hero .swiper-button-next,
-.swiper-button-prev {
-    color: #fff;
-}
-.hero .swiper-pagination-bullet {
-    background: #fff;
-    --swiper-pagination-bullet-horizontal-gap: 10px;
-    --swiper-pagination-bullet-size: 20px;
-}
-.swiper-horizontal > .swiper-pagination-bullets,
-.swiper-pagination-horizontal.swiper-pagination-bullets {
-    .swiper-pagination-bullet {
-        margin: 0 10px;
-    }
-}
-
-.hero .swiper-pagination-bullet-active {
-    background: #fff;
-}
