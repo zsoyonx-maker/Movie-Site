@@ -1,0 +1,14 @@
+/* 스킵 메뉴 */
+
+/* 가운데영역 */
+.container {
+    width: 1280px;
+    margin: 0 auto;
+    /* background: rgba(174, 239, 255, 0.219); */
+    position: relative;
+}
+
+/* 로우 영역 */
+.row {
+    padding: 0 16px;
+}
