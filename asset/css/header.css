@@ -40,8 +40,12 @@
     background-color: #e3d3f9;
     color: #38116a;
 }
+#header.active .header .nav ul li a {
+    color: #444;
+}
 
-@media (max-width: 1290px) {
+/* 미디어 쿼리 */
+@media (max-width: 1300px) {
     .container {
         width: 100%;
     }

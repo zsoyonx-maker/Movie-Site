@@ -5,8 +5,8 @@
 }
 .hero .swiper-pagination-bullet {
     background: rgba(255, 255, 255, 0.8);
-    width: 20px;
-    height: 20px;
+    width: 13px;
+    height: 13px;
 }
 .hero .swiper-pagination-bullet-active {
     background: rgba(255, 255, 255, 1);
@@ -24,7 +24,6 @@
         display: none;
     }
     .hero .swiper-pagination-bullet {
-        background: rgba(255, 255, 255, 0.8);
         width: 13px;
         height: 13px;
     }
